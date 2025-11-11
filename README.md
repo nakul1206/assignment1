@@ -42,5 +42,5 @@ This project simulates a premium online store inspired by Samsung’s product ec
 
 ---
 
-## 🗂️ Folder Structure
+
 
