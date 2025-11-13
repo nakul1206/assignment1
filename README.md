@@ -41,6 +41,7 @@ This project simulates a premium online store inspired by Samsung’s product ec
 | **Vanilla JavaScript (ES6)** | Interactivity, cart logic, and DOM manipulation |
 
 ---
+Link : https://nakul1206.github.io/assignment1/
 
 
 
